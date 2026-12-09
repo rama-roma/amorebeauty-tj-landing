@@ -317,3 +317,26 @@ section{position:relative}
   .cta-spark{display:none}
   .cta-actions .btn-ghost{justify-content:center;padding-right:8px}
 }
+
+/* ---- brand marquee v2: cards ---- */
+.brand-marquee{padding:22px 0;border-block:1px solid var(--line);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.marquee-track{display:flex;gap:0;width:max-content;animation:marquee 40s linear infinite}
+.bc{display:flex;align-items:center;gap:14px;margin-right:14px;padding:10px 26px 10px 10px;border-radius:22px;background:var(--white);border:1px solid var(--line);flex:none;transition:transform .45s var(--ease),background .3s,box-shadow .3s}
+.bc:hover{transform:translateY(-4px);box-shadow:0 16px 30px -18px rgba(111,96,86,.6);background:var(--blush)}
+.bc-mark{width:56px;height:56px;border-radius:16px;background:var(--blush);display:grid;place-items:center;flex:none;overflow:hidden;transition:background .3s}
+.bc-mark img{width:58%;height:58%;object-fit:contain}
+.bc-mark em{font-style:normal;font-family:var(--serif);font-weight:700;font-size:23px;letter-spacing:.02em;color:var(--taupe-d);line-height:1}
+.bc:hover .bc-mark{background:var(--taupe)}
+.bc:hover .bc-mark em{color:#fff}
+.bc-txt{display:flex;flex-direction:column;gap:3px;line-height:1.1;white-space:nowrap}
+.bc-txt b{font-family:var(--sans);font-weight:600;font-size:16px;color:var(--ink)}
+.bc-txt small{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--taupe)}
+@media (max-width:760px){
+  .brand-marquee{padding:16px 0}
+  .marquee-track{animation-duration:34s}
+  .bc{gap:12px;margin-right:10px;padding:8px 20px 8px 8px;border-radius:18px}
+  .bc-mark{width:46px;height:46px;border-radius:13px}
+  .bc-mark em{font-size:19px}
+  .bc-txt b{font-size:14.5px}
+  .bc-txt small{font-size:10px}
+}
